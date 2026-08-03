@@ -15,10 +15,16 @@
 
   <h2>🚀 About Me</h2>
   <p>
-    I'm <strong>Riya Joshi</strong>, a B.Tech Computer Science & Engineering student at
-    <strong>Bipin Tripathi Kumaon Institute of Technology</strong>, currently working as a
-    <strong>Software Development Trainee at Igniters Hub</strong> — building backend services in Python/Flask,
-    React front-ends, and AI POCs using local LLMs (Ollama), speech enhancement, and translation pipelines.
+    I'm a B.Tech CSE student at <strong>Bipin Tripathi Kumaon Institute of Technology</strong>, currently working as a
+    <strong>Software Development Trainee at Igniters Hub</strong>, where I build backend services in Python/Flask
+    and React front-ends, and develop AI proof-of-concepts around local LLM inference, speech enhancement, and
+    translation pipelines.
+  </p>
+  <p>
+    On the AI side, I work across the full LLM integration stack — prompting and inference with <strong>Llama 3.1
+    (via Groq)</strong> and <strong>Qwen</strong>, offline fallback inference with <strong>Ollama</strong>, and
+    retrieval-augmented generation with <strong>ChromaDB</strong> for domain-specific, context-grounded outputs
+    rather than raw model responses.
   </p>
   <p>
     Outside of code, I'm a national-level kickboxing and karate athlete, a published co-author, and a
@@ -26,13 +32,29 @@
   </p>
   <hr>
 
+  <h2>🛠️ Tech Stack</h2>
+  <p>
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,nodejs,react,docker,kubernetes,git" />
+  </p>
+  <p>
+    <strong>AI / LLM:</strong> Llama 3.1 (Groq), Qwen, Ollama (offline inference), ChromaDB (RAG),
+    prompt engineering, retrieval pipeline design<br>
+    <strong>Backend:</strong> Python, FastAPI, Flask, REST APIs, Pydantic validation, HMAC-based auth<br>
+    <strong>Web:</strong> React, React Native, Node.js, Express, MongoDB<br>
+    <strong>Data/DB:</strong> Couchbase, MongoDB, ChromaDB<br>
+    <strong>Infra:</strong> Docker, Kubernetes, AWS EC2, ArgoCD (CI/CD)<br>
+    <strong>ML/DSA:</strong> Scikit-learn, TensorFlow (basics), NLP · 800+ problems solved on LeetCode & GFG
+  </p>
+  <hr>
+
   <h2>💻 Projects</h2>
 
   <p>
     🏥 <strong><a href="#" target="_blank">AI-Powered Healthcare Assistance Platform</a></strong><br>
-    Offline-first clinical platform for rural healthcare — generates SOAP notes from voice/text,
-    runs multilingual (8-language) drug-safety checks via RAG, and auto-discovers devices over LAN
-    for clinics with no internet infrastructure.<br>
+    Offline-first clinical platform for rural healthcare. Generates SOAP notes from voice/text input,
+    runs RAG-based contraindication and drug-interaction checks (ChromaDB + a DDInter-backed lookup engine)
+    across 8 languages, and auto-discovers devices over LAN via mDNS/zeroconf for clinics with no internet.
+    Inference falls back from Groq (online) to Ollama (on-device) depending on connectivity.<br>
     <code>Next.js</code> <code>FastAPI</code> <code>Python</code> <code>Couchbase</code>
     <code>Groq / Llama 3.1</code> <code>Ollama</code> <code>ChromaDB</code> <code>RAG</code>
   </p>
@@ -64,13 +86,9 @@
   </p>
   <hr>
 
-  <h2>🛠️ Tech Stack</h2>
+  <h2>📊 GitHub Stats</h2>
   <p>
-    <strong>Languages:</strong> Python, Java, C++, JavaScript, SQL<br>
-    <strong>Web:</strong> React, React Native, Node.js, Express, MongoDB, RESTful APIs<br>
-    <strong>AI/ML:</strong> LLMs, RAG, NLP, Scikit-learn, TensorFlow (basics), Pandas, NumPy<br>
-    <strong>Tools & Platforms:</strong> Git, GitHub, Docker, Kubernetes, Linux, Postman<br>
-    <strong>DSA:</strong> 800+ problems solved on LeetCode & GeeksforGeeks
+    <img src="https://streak-stats.demolab.com?user=RiyaJoshi0103&theme=dark&hide_border=true" />
   </p>
   <hr>
 
