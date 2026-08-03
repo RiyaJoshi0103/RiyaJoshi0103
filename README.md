@@ -50,7 +50,7 @@
   <h2>💻 Projects</h2>
 
   <p>
-    🏥 <strong><a href="#" target="_blank">AI-Powered Healthcare Assistance Platform</a></strong><br>
+    🏥 <strong>AI-Powered Healthcare Assistance Platform</strong> <em>(in progress — link coming soon)</em><br>
     Offline-first clinical platform for rural healthcare. Generates SOAP notes from voice/text input,
     runs RAG-based contraindication and drug-interaction checks (ChromaDB + a DDInter-backed lookup engine)
     across 8 languages, and auto-discovers devices over LAN via mDNS/zeroconf for clinics with no internet.
@@ -60,27 +60,44 @@
   </p>
 
   <p>
-    🎥 <strong><a href="#" target="_blank">Meetzy — Video Conferencing Platform</a></strong><br>
+    💊 <strong><a href="https://github.com/RiyaJoshi0103/Medical-Chatbot4" target="_blank">Medical-Chatbot4</a></strong>
+    · <a href="https://medical-chatbot4-2.onrender.com/" target="_blank">Live Demo</a><br>
+    A RAG-based medical chatbot that grounds LLM responses in retrieved medical context instead of
+    relying on raw model knowledge.<br>
+    <code>Python</code> <code>LLM</code> <code>RAG</code>
+  </p>
+
+  <p>
+    🎥 <strong><a href="https://github.com/RiyaJoshi0103/MeetZy" target="_blank">Meetzy — Video Conferencing Platform</a></strong>
+    · <a href="https://meetzy-frontend.onrender.com" target="_blank">Live Demo</a><br>
     Low-latency video conferencing app with real-time chat, screen sharing, and participant controls,
     built on a custom STUN/TURN setup for reliable peer-to-peer connections.<br>
     <code>WebRTC</code> <code>WebSockets</code> <code>STUN/TURN</code>
   </p>
 
   <p>
-    🌐 <strong><a href="#" target="_blank">GitVerse — Distributed Version Control System</a></strong><br>
+    🏡 <strong><a href="https://github.com/RiyaJoshi0103/WanderLust-Airbnb" target="_blank">WanderLust — Airbnb Clone</a></strong>
+    · <a href="https://wanderlustairbnb11.onrender.com" target="_blank">Live Demo</a><br>
+    MERN-stack hotel booking platform inspired by Airbnb.<br>
+    <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>EJS</code>
+  </p>
+
+  <p>
+    🌐 <strong>GitVerse — Distributed Version Control System</strong> <em>(link coming soon)</em><br>
     A distributed VCS supporting core Git operations (clone, commit, push), containerized with Docker
     and deployed on AWS EC2 via Kubernetes, with an ArgoCD CI/CD pipeline for automated deployments.<br>
     <code>Docker</code> <code>AWS EC2</code> <code>Kubernetes</code> <code>ArgoCD</code>
   </p>
 
   <p>
-    🔐 <strong><a href="#" target="_blank">Network Anomaly Detection System</a></strong><br>
+    🔐 <strong><a href="https://github.com/RiyaJoshi0103/NetworkAnomalyDetection" target="_blank">Network Anomaly Detection System</a></strong><br>
     ML-based system for flagging anomalous network traffic patterns.<br>
     <code>Python</code> <code>Jupyter Notebook</code>
   </p>
 
   <p>
-    📈 <strong><a href="#" target="_blank">Zerodha Clone</a></strong><br>
+    📈 <strong><a href="https://github.com/RiyaJoshi0103/Zerodha" target="_blank">Zerodha Clone</a></strong>
+    · <a href="https://zerodha-frontend1.onrender.com" target="_blank">Live Demo</a><br>
     A stock trading interface clone replicating core trading UI/UX.<br>
     <code>React</code> <code>JavaScript</code>
   </p>
